@@ -86,6 +86,10 @@ Character-level favorability analysis shows that audience engagement varies cons
 
 For entertainment analytics, similar analysis could help evaluate talent, characters, intellectual property, or content elements that generate stronger audience affinity.
 
+## Limitations & Next Validation
+
+Average film rankings can hide polarized preferences or small subgroup sample sizes, and survey respondents may not represent the broader audience. Compare rank distributions and valid response counts across demographic groups; test original-trilogy messaging against alternatives and measure engagement before scaling a campaign.
+
 ## How I Built It
 
 - **Pandas:** Cleaned and transformed raw survey data, including Yes/No responses, checkbox-style multi-response fields, movie rankings, demographic variables, and character sentiment data.
